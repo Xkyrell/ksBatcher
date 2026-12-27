@@ -3,6 +3,14 @@ package me.xkyrell.batcher;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 
+/**
+ * Collects requests and deduplicates pending requests by key.
+ *
+ * @param <K> the request key type
+ * @param <V> the request value type
+ * @see Batcher
+ * @since 1.0
+ */
 public interface DeduplicatingBatcher<K, V> extends Batcher<K, V> {
 
     /**
